@@ -1,0 +1,108 @@
+/*
+ * File: styles.css
+ * Untuk desain kustom Skincare Store dengan Pink Pastel
+ */
+
+/* Mengatur font dasar dan warna teks */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333; /* Warna teks utama */
+    background-color: #fcf3f3; /* Latar belakang body Light Pink */
+}
+
+/* Kustomisasi Navbar */
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+/* Hero Section Kustom */
+.hero-section {
+    /* Ganti URL di bawah ini dengan gambar latar belakang skincare yang high quality */
+    background: url('hero-skincare-bg.jpg') no-repeat center center; 
+    background-size: cover;
+    height: 90vh; 
+    position: relative;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* Overlay sedikit gelap pink agar teks putih menonjol */
+    background-color: rgba(232, 168, 168, 0.4); 
+    z-index: 1;
+}
+
+.hero-section .container {
+    z-index: 2;
+    position: relative;
+}
+
+/* Custom warna primer Pink Pastel */
+.text-primary {
+    color: #e8a8a8 !important; /* Dusty Pink sebagai warna aksen utama */
+}
+
+/* Tombol dan Aksen Utama */
+.btn-primary {
+    background-color: #e8a8a8;
+    border-color: #e8a8a8;
+    color: white !important; /* Pastikan teks tombol berwarna putih */
+}
+
+.btn-primary:hover {
+    background-color: #d19595; /* Sedikit lebih gelap saat di-hover */
+    border-color: #d19595;
+}
+
+.btn-outline-primary {
+    color: #e8a8a8;
+    border-color: #e8a8a8;
+}
+
+.btn-outline-primary:hover {
+    background-color: #e8a8a8;
+    color: white !important;
+}
+
+/* Tombol CTA di Hero Section */
+.hero-section .btn-light {
+    color: #e8a8a8 !important; /* Teks tombol putih diubah menjadi Pink */
+}
+
+/* Kustomisasi Card Produk */
+.card {
+    border-radius: 10px; /* Sudut membulat untuk kesan lembut */
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+    padding: 15px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+    /* Box shadow dengan hint Pink */
+    box-shadow: 0 0.5rem 1rem rgba(232, 168, 168, 0.2)!important; 
+}
+
+/* Kustomisasi Footer link */
+.footer a:hover {
+    color: #e8a8a8 !important;
+}
+
+/* Header Section Title */
+h2 {
+    color: #e8a8a8;
+}
+
+/* Warna link navigasi saat aktif */
+.navbar-nav .nav-link.active {
+    border-bottom: 2px solid #e8a8a8;
+    color: #e8a8a8 !important;
+}

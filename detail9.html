@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beli Exfoliating Body Toner | SKIN GLOW</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <style>
+        /* --- Variabel & Tema Dasar Pink Pastel --- */
+        :root {
+            --pink-primary: #e8a8a8;
+            --pink-hover: #d19595;
+            --pink-light: #fcf3f3;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            background-color: var(--pink-light);
+        }
+
+        /* Warna Primer (Pink Pastel) */
+        .text-primary { color: var(--pink-primary) !important; }
+        .bg-primary { background-color: var(--pink-primary) !important; }
+
+        /* Tombol Utama */
+        .btn-primary {
+            background-color: var(--pink-primary);
+            border-color: var(--pink-primary);
+            color: white !important;
+        }
+        .btn-primary:hover {
+            background-color: var(--pink-hover);
+            border-color: var(--pink-hover);
+        }
+        .btn-outline-primary {
+            color: var(--pink-primary);
+            border-color: var(--pink-primary);
+            font-weight: bold;
+        }
+        .btn-outline-primary:hover {
+            background-color: var(--pink-primary);
+            color: white !important;
+            border-color: var(--pink-primary);
+        }
+
+        /* Styling untuk Tab Navigasi */
+        .nav-tabs .nav-link.active {
+            background-color: #fcf3f3 !important;
+            border-color: #e8a8a8 #e8a8a8 #fcf3f3 !important;
+            color: #e8a8a8 !important;
+            font-weight: bold;
+        }
+        .nav-tabs {
+            border-bottom: 1px solid #e8a8a8;
+        }
+
+        /* Styling Halaman Checkout (Untuk Simulasi Hasil Beli Sekarang) */
+        .checkout-container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            margin: 50px auto;
+            max-width: 850px;
+        }
+        .product-summary {
+            background-color: #ffeaea; /* Light pink background */
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: var(--pink-primary);
+            box-shadow: 0 0 0 0.25rem rgba(232, 168, 168, 0.25);
+        }
+
+        /* PENTING: Kontrol Tampilan Menggunakan ID dan :target */
+        /* Sembunyikan checkout secara default */
+        #checkout-page {
+            display: none;
+        }
+        /* Tampilkan checkout jika URL memiliki #checkout-page */
+        #checkout-page:target {
+            display: block;
+        }
+        /* Sembunyikan detail produk jika checkout ditampilkan */
+        #checkout-page:target + #product-detail {
+            display: none;
+        }
+    </style>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 text-primary" href="web.html">SKIN GLOW</a>
+            </div>
+    </nav>
+    
+    <div class="container py-3">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="web.html" class="text-muted text-decoration-none">Home</a></li>
+                <li class="breadcrumb-item"><a href="shop.html" class="text-muted text-decoration-none">Shop</a></li>
+                <li class="breadcrumb-item active text-primary" aria-current="page">Exfoliating Body Toner</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="container my-4">
+        <div class="row">
+            
+            <div class="col-lg-5 mb-4">
+                <img src="img/toner badn.webp" class="img-fluid rounded shadow-sm mb-3" alt="Exfoliating Body Toner">
+                
+                <div class="row row-cols-4 g-2">
+                    <div class="col"><img src="img/tekstur toner.webp" class="img-fluid border p-1 rounded" alt="Tekstur Cair"></div>
+                    <div class="col"><img src="img/pakai tonr.webp" class="img-fluid border p-1 rounded" alt="Botol Toner"></div>
+                    <div class="col"><img src="img/toner.webp" class="img-fluid border p-1 rounded" alt="Hasil Pemakaian"></div>
+                </div>
+            </div>
+            
+            <div class="col-lg-7">
+                <h1 class="display-4 fw-bold mb-2">Exfoliating Body Toner</h1>
+                <p class="lead text-muted border-bottom pb-3">Toner pengelupas lembut untuk tubuh, membantu mengangkat sel kulit mati, mengatasi keratosis pilaris, dan mencerahkan area gelap.</p>
+
+                <div class="d-flex align-items-center mb-3">
+                    <div class="text-warning fs-5 me-2">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <span class="text-muted">(4.5 dari 85 Reviews)</span>
+                </div>
+                
+                <h2 class="fw-bold text-primary mb-4">Rp 50.000</h2> 
+
+                <div class="d-flex align-items-center mb-4">
+                        <label for="quantity" class="form-label mb-0 me-3 fw-bold">Jumlah:</label>
+                        <input type="number" id="quantity" class="form-control w-25 me-3" value="1" min="1">
+
+                        <a href="#cart-confirmation" class="btn btn-primary btn-lg flex-grow-1 shadow-lg me-2">
+                            <i class="bi bi-bag-fill me-2"></i> Tambah ke Keranjang
+                        </a>
+                        <a href="belisekarang9.html" class="btn btn-outline-primary btn-lg flex-grow-1">
+                            Beli Sekarang
+                        </a>
+                    </div>
+                
+                <div class="row border-top pt-3 text-center">
+                    <div class="col">
+                        <i class="bi bi-fire text-primary fs-3"></i>
+                        <p class="small text-muted mb-0">Exfoliasi Kimia Lembut</p>
+                    </div>
+                    <div class="col">
+                        <i class="bi bi-sun-fill text-primary fs-3"></i>
+                        <p class="small text-muted mb-0">Atasi Kulit Kusam</p>
+                    </div>
+                    <div class="col">
+                        <i class="bi bi-patch-check-fill text-primary fs-3"></i>
+                        <p class="small text-muted mb-0">Meningkatkan Tekstur Kulit</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <ul class="nav nav-tabs justify-content-center" id="bodyTonerTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active text-dark" id="deskripsi-tab" data-bs-toggle="tab" data-bs-target="#deskripsi" type="button" role="tab" aria-controls="deskripsi" aria-selected="true">Deskripsi Produk</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link text-dark" id="bahan-tab" data-bs-toggle="tab" data-bs-target="#bahan" type="button" role="tab" aria-controls="bahan" aria-selected="false">Bahan Utama & Cara Pakai</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link text-dark" id="review-tab" data-bs-toggle="tab" data-bs-target="#review" type="button" role="tab" aria-controls="review" aria-selected="false">Customer Reviews (85)</button>
+            </li>
+        </ul>
+        <div class="tab-content p-4 border bg-white rounded-bottom shadow-sm">
+            <div class="tab-pane fade show active" id="deskripsi" role="tabpanel" aria-labelledby="deskripsi-tab">
+                <h4 class="text-primary mb-3">Solusi Exfoliasi Tubuh Tanpa Scrub</h4>
+                <p>Exfoliating Body Toner adalah cairan perawatan tubuh yang bekerja seperti toner wajah, namun diformulasikan untuk kulit tubuh. Mengandung asam eksfoliasi ringan untuk membersihkan pori-pori dan mengangkat penumpukan kulit mati yang menyebabkan kulit kusam atau tekstur kasar.</p>
+                <p>Cocok digunakan secara berkala untuk menjaga kulit tetap halus dan cerah, terutama pada area lipatan yang rawan gelap.</p>
+                <h6 class="fw-bold">Fungsi Kunci:</h6>
+                <ul>
+                    <li>Exfoliasi: Mengangkat kulit mati penyebab kusam dan jerawat punggung.</li>
+                    <li>Mencerahkan: Mengurangi tampilan noda hitam dan warna kulit tidak merata.</li>
+                    <li>Menghaluskan: Membantu meratakan tekstur kulit yang kasar (chicken skin/keratosis pilaris).</li>
+                </ul>
+            </div>
+            <div class="tab-pane fade" id="bahan" role="tabpanel" aria-labelledby="bahan-tab">
+                <h4 class="text-primary mb-3">Bahan Unggulan</h4>
+                <p>Mengandung AHA/BHA kompleks (untuk pengelupasan kimia), Centella Asiatica (untuk menenangkan), dan Gliserin (untuk menghidrasi). Tidak mengandung alkohol keras.</p>
+                <h4 class="text-primary mt-4 mb-3">Cara Pakai</h4>
+                <p>Setelah mandi, tuangkan Body Toner pada kapas secukupnya. Usapkan secara lembut pada kulit tubuh, fokus pada area yang gelap atau kasar (siku, lutut, punggung). Biarkan meresap sebelum menggunakan body lotion. Gunakan 2-3 kali seminggu pada malam hari, dan jangan lupa menggunakan tabir surya di pagi hari.</p>
+            </div>
+            <div class="tab-pane fade" id="review" role="tabpanel" aria-labelledby="review-tab">
+                <h4 class="text-primary mb-3">Ulasan Pelanggan</h4>
+                <div class="mb-3 pb-3 border-bottom">
+                    <p class="mb-1 fw-bold">Maya R. <span class="text-warning ms-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></p>
+                    <p class="small text-muted mb-1">"Body toner ini penyelamat! Kulit di belakang lengan saya yang kasar jadi jauh lebih halus setelah dua minggu pakai. Benar-benar bisa menggantikan scrub."</p>
+                </div>
+                <div class="mb-3 pb-3 border-bottom">
+                    <p class="mb-1 fw-bold">Joko W. <span class="text-warning ms-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span></p>
+                    <p class="small text-muted mb-1">"Efektif untuk jerawat punggung yang membandel. Saya suka karena cairannya cepat kering dan tidak perlu dibilas. Sedikit perih di awal tapi hasilnya bagus."</p>
+                </div>
+                <button class="btn btn-outline-primary btn-sm mt-2">Lihat Semua Ulasan (85)</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light py-4 mt-5 border-top">
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
